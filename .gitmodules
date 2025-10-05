@@ -1,0 +1,3 @@
+[submodule "vendor/core"]
+	path = vendor/core
+	url = git@github.com:DataScientist-DB/uws-core.git
