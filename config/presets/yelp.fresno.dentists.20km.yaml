@@ -1,0 +1,9 @@
+adapter: yelp_nextdata
+search:
+  term_list: ["dentist"]
+  location: "San Jose, CA"
+radius_km: 20
+paging:
+  max_pages: 1
+filters:
+  require_phone: true

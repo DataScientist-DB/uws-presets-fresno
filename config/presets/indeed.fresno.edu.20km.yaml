@@ -1,0 +1,13 @@
+adapter: indeed
+query:
+  industry: "education"
+  company: ""
+location: "San Jose, CA"
+radius_km: 20
+filters:
+  min_rating: 3.1
+  max_rating: 4.2
+  min_views: 1500
+  min_salary_label: "1.2K"
+paging:
+  max_pages: 3

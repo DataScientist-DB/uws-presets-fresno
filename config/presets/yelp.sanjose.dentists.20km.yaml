@@ -1,0 +1,6 @@
+adapter: yelp_nextdata
+search:
+  term_list: ["dentist"]
+  location: "San Jose, CA"
+paging:
+  max_pages: 1
